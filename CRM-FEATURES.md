@@ -1,7 +1,10 @@
 
 -   **Dashboard**
 
-    -   **Charts**: It is showing charts for Invoice Amount month wise.
+    -   **Charts**: It is showing charts for Invoice Amount, month wise.
+
+-   **HeaderMenu**
+    -   **Subscription List**: List of all subscription purchased by user. Every list is based on selected subscription.
     -   **Full Screen**: It is used to maximize the screen.
     -   **Themes**: Provide different color themes.
     -   **Settings**
@@ -14,52 +17,52 @@
 
     -   **Customer**
 
-        -   *New* : To create a new customer, fill all the details correctly and click on the submit button. This will create a new customer for an account that you have selected in ‘Configuration Name’ field.
+        -   *New* : To create a new customer, fill all the details correctly and click on the submit button. This will create a new customer for an account that user have selected in ‘Configuration Name’ field.
         -   *List* : It shows the list of customers detail account wise. Click on the account name, to see the list of customers of that account.
-        -   In the top of the list, there is an option of Filter. Click on that button. You can get Customer list by Customer Name, Email Address and Status of Customer.
+        -   In the top of the list, there is an option of Filter. User can get Customer list by Customer Name, Email Address and Status of Customer.
             After selecting options, click on Apply button to get data.
             If you want to clear filter search, click on Reset button.
 
     -   **Sales Funnel (Relationship)**
 
-        -   *New* : Allows you to create new relationship
+        -   *New* : Allows user to create new relationship
         -   *List* : Get all List of relationships. 
 
     -   **Invoice**
 
         -   *New* : To create new invoice, fill all the details correctly and click on the submit button. This will create a new invoice for an account that you have selected in ‘Configuration Name’ field.
         -   *List* : In List Invoice, It shows list of Invoice account wise. Click on account name, to see the list of invoice of that account.
-        -   In the top of list, there is an option of Filter. Click on that button. You can get Invoice list by Invoice Number, Customer Name, Status of Invoice, Date of Invoice, Total Amount of Invoice and Due Amount of Invoice.
+        -   In the top of list, there is an option of Filter. User can get Invoice list by Invoice Number, Customer Name, Status of Invoice, Date of Invoice, Total Amount of Invoice and Due Amount of Invoice.
             After selecting options, click on Apply button to get data.
-            If you want to clear filter search, click on Reset button.
+            If user want to clear filter search, click on Reset button.
 
     -   **Transaction List**
 
         -   The list of transaction(payment) made against the invoice is listed here.
-        -   In the top of list, there is an option of Filter. Click on that button. You can get Transaction list by Customer Name, Invoice Number and Date of Transaction.
+        -   In the top of list, there is an option of Filter. User can get Transaction list by Customer Name, Invoice Number and Date of Transaction.
             After selecting options, click on Apply button to get data.
-            If you want to clear filter search, click on Reset button.
+            If user want to clear filter search, click on Reset button.
 
     -   **Order List**
 
-        -   Order List, Here you can see the list of Orders made by you.
-            Orders are listed based on the selected website. You can chnage the website from dropdown.
-        -   You can view the details of order by clicking on arrow (expand) icon in very first column of the list.
-        -   You can download order by clicking on Download icon in the last column of the list.
+        -   Order List, Here you can see the list of Orders made by user.
+            Orders are listed based on the selected website. User can change the website from drop-down.
+        -   User can view the details of order by clicking on arrow (expand) icon in very first column of the list.
+        -   User can download order by clicking on Download icon in the last column of the list.
 
     -   **Request Quotes**
 
         There are two secctions, **Request Quote** and **Request Info**
 
-        -   *Request Quote*, Here you can see the list of Request Quotes.
-        -   Request Quotes are listed based on the selected website. You can chnage the website from dropdown.
-        -   You can view the details of request quote by clicking on arrow (expand) icon in very first column of the list.
-        -   You can download request quote by clicking on Download icon in the last column of the list.
+        -   *Request Quote*, Here user can see the list of Request Quotes.
+        -   Request Quotes are listed based on the selected website. User can change the website from drop-down.
+        -   User can view the details of request quote by clicking on arrow (expand) icon in very first column of the list.
+        -   User can download request quote by clicking on Download icon in the last column of the list.
 
-        -   *Request Info,* Here you can see the list of Request Info.
-        -   Request Info are listed based on the selected website. You can chnage the website from dropdown.
-        -   You can view the details of request info by clicking on arrow (expand) icon in very first column of the list.
+        -   *Request Info,* Here user can see the list of Request Info.
+        -   Request Info are listed based on the selected website. User can change the website from drop-down.
+        -   User can view the details of request info by clicking on arrow (expand) icon in very first column of the list.
 
     -   **Invite**
 
-        -   Here you can invite someone with specified roles like accountant, admin, client to work on CRM.
+        -   Here user can invite someone with specified roles like accountant, admin, client to work on CRM.
